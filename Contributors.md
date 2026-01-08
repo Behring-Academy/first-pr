@@ -24,3 +24,4 @@
 - [Bruno Gomes](https://github.com/BrunoGomes-Dev)
 - [Ágata Yoon Faria de Lima](https://github.com/aga-yoon111)
 - [Arthur Milander](https://github.com/Square-cpu)
+- [Ana Luíza Moraes Moritz da Nova](https://github.com/AnaLuiza-DaNova)
